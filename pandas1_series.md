@@ -18,9 +18,9 @@
    `import pandas as pd`
 ## pandas Series
   ### 리스트(list)를 시리즈(Series)변경
-   `pd.Series()
-   lt = [4.1,5.5,9.0,15.0,19.0,21.3]
-    slt = pd.Series(lt)
-    print(slt)
-   `
+  `pd.Series()`
+  `lt = [4.1,5.5,9.0,15.0,19.0,21.3]` 
+  `slt = pd.Series(lt)` 
+  `print(slt)` 
+  
  
