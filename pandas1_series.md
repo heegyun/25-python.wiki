@@ -14,3 +14,5 @@
   * DataFrame
      * 2차원 자료구조
      * DataFrame는 행과 열이 있는 테이블 데이터
+# pandas 라이브러리 추가
+   `import pandas as pd`
