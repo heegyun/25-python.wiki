@@ -25,5 +25,7 @@
     lt = [4.1,5.5,9.0,15.0,19.0,21.3]
     slt = pd.Series(lt) 
     print(slt)
-  
+
+ ### 리스트를 변경한 series index values 
+  `pd.Series()` 
  
