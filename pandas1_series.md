@@ -260,13 +260,13 @@
     
 ***
     print('중복제거: ')
-    print(sdt1.drop_duplicates())
+    print(sdt1 = sdt1.drop_duplicates())
     print('중복제거반영 확인: ')
     print(sdt1)
     결과
-    중복제거: 
+   중복제거반영 확인: 
     1월  4.1
     3월  9.0
-    4월  15.0
-
+    5월  19.0
+    6월  21.3 
 ***
