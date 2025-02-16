@@ -28,7 +28,7 @@
  ### 리스트를 변경한 series index, values 
   
 ***
-    print('Index :', slt.index)  -> `Index : RangeIndex(start=0, stop=7,  step=1)`
-    print('Index :', slt.keys())
-    print('value:', slt.values)
+    print('Index :', slt.index)  결과 -> Index : RangeIndex(start=0, stop=6,  step=1)
+    print('Index :', slt.keys()) 결과 -> Index : RangeIndex(start=0, stop=6,  step=1)
+    print('value:', slt.values)  결과 -> value: [4.1 5.5 9. 15. 19. 21.3]
  
