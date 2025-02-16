@@ -18,5 +18,5 @@
    `import pandas as pd`
 ## pandas Series
   ### 리스트(list)를 시리즈(Series)변경
-      `pd.Series()`
+   `pd.Series()`
  
