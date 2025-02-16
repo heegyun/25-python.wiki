@@ -224,3 +224,10 @@
      * sort_index(ascending = True) : 인덱스로 정렬
      * sort_values(ascending = False) : 값으로 정렬
      * to_frame() : 시리즈를 데이터프레임으로 변경
+
+***
+    dt = {'1월':4.1,'2월':5.5,'3월':9.0,'4월':15.0,'5월':19.0,'6월':21.3}
+    sdt1 = pd.Series(dt) 
+    sdt2 = pd.Series(dt.values())
+
+***
