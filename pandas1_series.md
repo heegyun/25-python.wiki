@@ -129,8 +129,16 @@
     4   True
     5   True
 
-    slt[slt > 10]
-   결과
+    slt[slt > 10]     ==  slt[slt .values > 10]
+    결과
     3   15.0
     4   19.0
     5   21.3
+   
+    slt[slt.index >=3]    
+    결과
+    3   15.0
+    4   19.0
+    5   21.3
+    
+
