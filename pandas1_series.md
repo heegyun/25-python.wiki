@@ -231,3 +231,20 @@
     sdt2 = pd.Series(dt.values())
 
 ***
+    print('비교: ' , sdt1.equals(std2))   결과 -> False
+ 
+***
+  
+    print('변경: ')
+    sdt1 = sdt1.replace(5.5,15)
+    print(sdt1)
+    결과
+    1월  4.1
+    2월  15.0
+    3월  9.0
+    4월  15.0
+    5월  19.0
+    6월  21.3 
+
+***
+ 
