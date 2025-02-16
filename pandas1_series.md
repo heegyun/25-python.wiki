@@ -215,4 +215,12 @@
      * min() : 최소
      * std() : 표준편차
 
-***
+### 자주 사용되는 메소드
+     * equals(): 시리즈와 시리즈가 같은 지 비교, 키와 값이 모두 같아야 함
+     * replace(): 특정값을 가진 요소 값을 변경 
+     * isin() : 시리즈에 포함된 값이 있는지 확인
+     * drop_duplicates() : 중복값이 없는 시리즈 반환
+     * append() : 2개 이상의 시리즈 연결
+     * sort_index(ascending = True) : 인덱스로 정렬
+     * sort_values(ascending = False) : 값으로 정렬
+     * to_frame() : 시리즈를 데이터프레임으로 변경
