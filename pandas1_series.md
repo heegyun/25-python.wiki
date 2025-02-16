@@ -36,14 +36,28 @@
     dt = {'1월':4.1,'2월':5.5,'3월':9.0,'4월':15.0,'5월':19.0,'6월':21.3}
     sdt = pd.Series(dt) 
     print(sdt)
-### 딕셔너리를 변경한 series index, values 
+#### 딕셔너리를 변경한 series index, values 
 ***
     print('Index :', sdt.index)  결과 -> Index : Index(['1월','2월','3월','4월','5월','6월'])
     print('Index :', sdt.keys()) 결과 -> Index : Index(['1월','2월','3월','4월','5월','6월'])
     print('value:', sdt.values)  결과 -> value: [4.1 5.5 9. 15. 19. 21.3]
+
 ### 시리즈(Series) 인덱스(index)변경하기
 ***
     ltk = ['1월','2월','3월','4월','5월','6월']
     lt = [4.1 5.5 9. 15. 19. 21.3]
-    
+
+#### 생성시 변경하기 
+***
+    slt = pd.Series(lt, index=ltk) 
+    print(slt)
  
+    결과
+    1월 4.1
+    2월 5.5
+    3월 9.0
+    4월 15.0
+    5월 19.0
+    6월 21.3
+
+
