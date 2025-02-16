@@ -19,16 +19,17 @@
 ## pandas Series
   ### 리스트(list)를 시리즈(Series)변경 
   `pd.Series()`
-
 ***
     lt = [4.1,5.5,9.0,15.0,19.0,21.3]
     slt = pd.Series(lt) 
     print(slt)
 
  ### 리스트를 변경한 series index, values 
-  
 ***
     print('Index :', slt.index)  결과 -> Index : RangeIndex(start=0, stop=6,  step=1)
     print('Index :', slt.keys()) 결과 -> Index : RangeIndex(start=0, stop=6,  step=1)
     print('value:', slt.values)  결과 -> value: [4.1 5.5 9. 15. 19. 21.3]
- 
+
+ ### 딕셔너리(dictionary)를 시리즈(Series)로 변경 
+  `pd.Series()` 
+***
