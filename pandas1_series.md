@@ -24,7 +24,7 @@
     slt = pd.Series(lt) 
     print(slt)
 
- ### 리스트를 변경한 series index, values 
+ #### 리스트를 변경한 series index, values 
 ***
     print('Index :', slt.index)  결과 -> Index : RangeIndex(start=0, stop=6,  step=1)
     print('Index :', slt.keys()) 결과 -> Index : RangeIndex(start=0, stop=6,  step=1)
@@ -41,3 +41,9 @@
     print('Index :', sdt.index)  결과 -> Index : Index(['1월','2월','3월','4월','5월','6월'])
     print('Index :', sdt.keys()) 결과 -> Index : Index(['1월','2월','3월','4월','5월','6월'])
     print('value:', sdt.values)  결과 -> value: [4.1 5.5 9. 15. 19. 21.3]
+### 시리즈(Series) 인덱스(index)변경하기
+***
+    ltk = ['1월','2월','3월','4월','5월','6월']
+    lt = [4.1 5.5 9. 15. 19. 21.3]
+    
+ 
