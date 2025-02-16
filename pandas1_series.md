@@ -33,3 +33,6 @@
  ### 딕셔너리(dictionary)를 시리즈(Series)로 변경 
   `pd.Series()` 
 ***
+    dt = {'1월':4.1,'2월':5.5,'3월':9.0,'4월':15.0,'5월':19.0,'6월':21.3}
+    sdt = pd.Series(dt) 
+    print(sdt)
