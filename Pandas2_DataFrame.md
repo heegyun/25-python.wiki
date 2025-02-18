@@ -34,4 +34,20 @@ df['지역']
 ````
 ##### 실행 결과
 ![image](https://github.com/user-attachments/assets/116a98ab-ee08-43c2-a2f7-d913f1cb43cf)
-
+````
+type(df['지역']) 
+````
+##### 실행 결과
+![image](https://github.com/user-attachments/assets/81891ad9-d5ec-4614-a858-141bad1d8d48)
+### 외부 데이터 가져오기
+  * csv 읽기
+    * 한글 파일명을 사용할 경우: df = pd.read_csv('파일명', engine='python')
+    * 파일 내용 한글이 깨지는 경우: df = pd.read_csv('파일명', engine='python', encoding='cp949')
+     ```
+     df = pd.read_csv('파일명')
+     ```
+ * 엑셀 읽기
+    * 한글 파일명을 사용할 경우:  df = pd.read_excel('파일명')
+     ```
+     df = pd.read_excel('파일명')
+     ```
