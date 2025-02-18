@@ -252,5 +252,23 @@ df.tail(2)
 ##### 실행 결과
 ![image](https://github.com/user-attachments/assets/300c76d9-8cff-4735-bba2-636b9f5a409a)
 ***
-
-
+#### 자주 사용되는 메소드
+  * 행열 전환: df.T
+  * 정렬
+     * 행열 인덱스 정렬: df.sort_index(axis=n), n 생략 또는 0: 행, 1:열
+     * 행열 값 정렬: df.sort_values()
+````
+df
+````
+##### 실행 결과
+![image](https://github.com/user-attachments/assets/00ec7bff-5140-43c1-9000-efbdf685a108)
+````
+df.T
+````
+##### 실행 결과
+![image](https://github.com/user-attachments/assets/4c7ecb26-64c7-45d9-b84f-9c060e813bf8)
+***
+#### 데이터프레임으로 그래프 그리기
+````
+import matplotlib.pyplot as plt
+````
