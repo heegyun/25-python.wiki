@@ -118,4 +118,43 @@ df['주간평균']
 ````
 ##### 실행 결과
 ![image](https://github.com/user-attachments/assets/08b306af-3bf6-4ae3-83db-ca04aab4e0a0)
+````
+df[['주간평균', '최저값']]
+````
+##### 실행 결과
+![image](https://github.com/user-attachments/assets/6f28c687-19e6-49a2-8d1f-525968a26054)
+````
+# 특정행 가져오기
+df['부산':'인천']
+````
+##### 실행 결과
+![image](https://github.com/user-attachments/assets/2db4b69e-d99c-46ba-bc5c-57fcf854ad5a)
+
+***
+#### df.loc[행인덱스, 열인덱스]
+  * 특정 열 가져오기 : df.loc[:,열인덱스]
+  * 특정 행 가져오기 : df.loc[행인덱스, :]
+  * 특정 항목 가져오기 : df.loc[행인덱스, 열인덱스]
+````
+# 특정 열명 가져오기
+df.loc[:, '최저값'] # :의 의미는  모든 행의 자리에 있는 최저값 열 가져오기
+````
+##### 실행 결과
+![image](https://github.com/user-attachments/assets/b9ac2a13-fce1-4361-8e1d-45d350460cec)
+````
+df.loc[:,'주간평균':'최저값']
+````
+##### 실행 결과
+![image](https://github.com/user-attachments/assets/def8f4c7-46a7-4c99-9f17-6793ad333b3f)
+````
+# 특정 행 가져오기
+df.loc['부산',:]
+````
+##### 실행 결과
+![image](https://github.com/user-attachments/assets/f5f0cfb2-621e-4c06-ae08-dc59650de198)
+````
+df.loc[['부산','인천'],:]
+````
+##### 실행 결과
+![image](https://github.com/user-attachments/assets/23fffbe9-36ac-482d-b5ed-ab68504a1c8a)
 
