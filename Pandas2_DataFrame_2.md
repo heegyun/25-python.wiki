@@ -71,3 +71,51 @@ print('행인덱스 : ', df.index)
 ````
 ##### 실행 결과
 ![image](https://github.com/user-attachments/assets/88ee2a8a-2a8f-4558-a523-bf8f7eacd599)
+````
+# 열명의 공백 제거
+df.columns = [item.strip() for item in df.columns]
+df.columns
+````
+##### 실행 결과
+![image](https://github.com/user-attachments/assets/4fa37dc1-192d-4c72-bdac-d89241d9f45c)
+````
+# 지역 컬럼을 행 인덱스로 지정
+df = df.set_index('지역')
+df
+````
+##### 실행 결과
+![image](https://github.com/user-attachments/assets/4556def9-9a87-4e0f-bf31-f33cc81b5627)
+````
+df.index
+````
+##### 실행 결과
+![image](https://github.com/user-attachments/assets/d9b60aad-ca58-4816-9477-c4582609dfe9)
+````
+# 인덱스를 일반 데이터 열로 전환
+df =  df.reset_index()
+df
+````
+##### 실행 결과
+![image](https://github.com/user-attachments/assets/a5a7b9d8-1fca-438d-89bf-b8003524890e)
+
+***
+#### 데이터프레임 인덱싱(Indexing)과 슬라이싱(Slicing)
+````
+df = df.set_index('지역')
+df.head()
+````
+##### 실행 결과
+![image](https://github.com/user-attachments/assets/1b4323da-07d0-4a68-89e0-e7fbe45641a8)
+
+***
+
+#### df[]
+  * 특정 열 가져오기: df[열인덱스], df[열인덱스 리스트]
+  * 특정 행 가져오기: df[시작행인덱스: 종료행인덱스] 
+````
+# 특정 열 가져오기
+df['주간평균']
+````
+##### 실행 결과
+![image](https://github.com/user-attachments/assets/08b306af-3bf6-4ae3-83db-ca04aab4e0a0)
+
