@@ -53,3 +53,21 @@ print(df.count(axis='columns')) # axis = 0은 행의 갯수, axis=1or columns는
 ````
 ##### 실행 결과
 ![image](https://github.com/user-attachments/assets/e64f9edc-21d3-41cf-af57-fab6beeeab73)
+````
+# 데이터프레임의 원소의 총 개수
+print(df.size)
+````
+##### 실행 결과
+![image](https://github.com/user-attachments/assets/9a4d9724-44ba-4cad-afe2-53714d3a48e6)
+````
+# 데이터프레임의 인덱스
+print('열인덱스 : ', df.columns)
+print('행인덱스 : ', df.index)
+````
+##### 실행 결과
+![image](https://github.com/user-attachments/assets/fdea385d-5acc-4c62-89b1-5825c7f73718)
+````
+# df['지역']
+````
+##### 실행 결과
+![image](https://github.com/user-attachments/assets/88ee2a8a-2a8f-4558-a523-bf8f7eacd599)
