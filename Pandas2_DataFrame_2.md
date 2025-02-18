@@ -157,4 +157,25 @@ df.loc[['부산','인천'],:]
 ````
 ##### 실행 결과
 ![image](https://github.com/user-attachments/assets/23fffbe9-36ac-482d-b5ed-ab68504a1c8a)
-
+````
+df.loc['부산':'인천',:]
+````
+##### 실행 결과
+![image](https://github.com/user-attachments/assets/744e381e-687a-4c7e-94b2-923b857cf099)
+````
+# 특정 항목 가져오기(부산 지역의 주간평균값만)
+df.loc['부산','주간평균']
+````
+##### 실행 결과
+![image](https://github.com/user-attachments/assets/a3434289-c852-4951-bec7-a2845fa184cb)
+````
+# 특정 항목 가져오기(부산,인천지역의 주간평균,최저값만)
+df.loc[['부산','인천'],['주간평균','최저값']]
+````
+##### 실행 결과
+![image](https://github.com/user-attachments/assets/993fdb40-2284-4e3b-9e95-8642ef87b8da)
+````
+df.loc['부산':'인천','주간평균':'최저값']
+````
+##### 실행 결과
+![image](https://github.com/user-attachments/assets/bf4a64f8-6f44-4e32-8fcc-04708be077a5)
