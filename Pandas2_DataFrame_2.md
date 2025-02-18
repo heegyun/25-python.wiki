@@ -34,3 +34,22 @@ df.info()
 ````
 ##### 실행 결과
 ![image](https://github.com/user-attachments/assets/15c207b3-a6dc-4f4a-a5ff-5bbcc5ce38fb)
+````
+# 데이터프레임의 크기 확인
+print('데이터프레임(행, 열) : ', df.shape)
+print('데이터프레임 행 개수 len : ', len(df))
+print('데이터프레임 행 개수 len : ', len(df.index))
+print('데이터프레임 행 개수 shape : ', df.shape[0])
+print('데이터프레임 열 개수 len : ', len(df.columns))
+print('데이터프레임 열 개수 shape : ', df.shape[1])
+````
+##### 실행 결과
+![image](https://github.com/user-attachments/assets/0c30712f-4e6c-4b3a-a403-09f0f873d5ce)
+````
+# 데이터프레임 각 열의 개수 확인
+print(df.count())
+print('-'*20)
+print(df.count(axis='columns')) # axis = 0은 행의 갯수, axis=1or columns는 열의 갯수를 말함
+````
+##### 실행 결과
+![image](https://github.com/user-attachments/assets/e64f9edc-21d3-41cf-af57-fab6beeeab73)
