@@ -272,3 +272,12 @@ df.T
 ````
 import matplotlib.pyplot as plt
 ````
+````
+import matplotlib.pyplot as plt
+plt.rc('font', family='Malgun Gothic')
+plt.rcParams['axes.unicode_minus'] = False
+df.plot(figsize=(10,7))
+plt.show()
+````
+##### 실행 결과
+![image](https://github.com/user-attachments/assets/bc140683-b585-4f31-bca2-a1aeb78f831f)
