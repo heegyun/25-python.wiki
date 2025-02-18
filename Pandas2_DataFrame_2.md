@@ -20,3 +20,17 @@ df
  * 데이터프레임 개수 확인 : df.count()
     * Null 이 아닌 행의 개수 확인
     * axis = 'columns' : Null 이 아닌 열의 개수 확인
+ * 데이터프레임의 인덱스
+    * 열의 인덱스 : df.columns
+    * 행의 인덱스 : df.index
+    * 데이터프레임의 인덱스 변경
+      * 열인덱스 명 변경: df.column = [열명인덱스]
+      * 열항목 중 하나를 인덱스로 사용 : df.set_index(열명)
+      * 인덱스를 일반 데이터 열로 전환 : df.reset_index()
+
+***
+````
+df.info()
+````
+##### 실행 결과
+![image](https://github.com/user-attachments/assets/15c207b3-a6dc-4f4a-a5ff-5bbcc5ce38fb)
