@@ -231,3 +231,13 @@ df.iloc[1:4,0:3]
 ````
 ##### 실행 결과
 ![image](https://github.com/user-attachments/assets/d83332ab-b76d-4a91-a477-99ea6663d227)
+
+***
+#### 데이터프레임(DataFrame)기본 조회와 기초 통계 메소드
+  * head(n): 상위(n)개 조회, n생략시 5개 조회
+  * tail(n): 하위(n)개 조회, n생략시 5개 조회
+  * describe() : 요약 통계량 계산
+  * mean() : 평균
+  * max() : 최대
+  * min() : 최소
+  * std() : 표준편차
