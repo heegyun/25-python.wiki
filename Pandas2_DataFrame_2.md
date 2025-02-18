@@ -241,3 +241,16 @@ df.iloc[1:4,0:3]
   * max() : 최대
   * min() : 최소
   * std() : 표준편차
+***
+````
+df.head(2)
+````
+##### 실행 결과
+![image](https://github.com/user-attachments/assets/6caa99c9-f436-4b05-95f5-d4c3661d5ecf)
+````
+df.tail(2)
+````
+##### 실행 결과
+![image](https://github.com/user-attachments/assets/300c76d9-8cff-4735-bba2-636b9f5a409a)
+
+
